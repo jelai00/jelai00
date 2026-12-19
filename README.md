@@ -10,6 +10,8 @@
 | 내 브랜치와 원격 브랜치는 어디서 갈라졌을까? | `git fetch` 후 `git log --oneline --graph --all`로 따라가기 |
 | 이미 올린 한 줄을 어떻게 취소할까? | `git revert`로 되돌린 뒤 두 커밋 비교하기 |
 
+> 실습할 때는 `git status`로 현재 브랜치와 변경된 파일부터 확인합니다.
+
 ## 기록과 다음 목표
 
 - [x] [Git 멘토링](https://github.com/jelai00/git-mentoring)에서 주차별로 브랜치를 만들고 PR 보내기
